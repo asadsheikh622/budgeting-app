@@ -1,6 +1,5 @@
 
-var arr =[ input1.value]
-console.log(arr)
+var arr =[]
 
 function output() {
     var input = document.getElementById("budget-input")
@@ -15,4 +14,7 @@ function secondoutput() {
     dikhaodosra.innerHTML = input1.value
     var total = document.getElementById("span3")
     total.innerHTML = input.value - input1.value
+   arr.push(input.value - input1.value)
+   console.log(arr)
+
 }

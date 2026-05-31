@@ -15,6 +15,15 @@ body {
     border-radius: 10px 10px 0 0;
 }
 
+@media screen and (max-width: 600px) {
+    body {
+        width: 100%;
+        padding: 0px;
+        margin: 0px;
+        font-size: 10px;
+    }
+}
+
 .main {
     margin-top: 20px;
     padding: 20px;
@@ -56,6 +65,32 @@ body {
     cursor: pointer;
 }
 
+@media screen and (max-width: 600px) {
+    .main {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .input {
+        width: 80%;
+    }
+
+    .budget-expense {
+        width: 90%;
+    }
+
+    .second {
+        width: 70%;
+        margin: auto;
+    }
+
+    .second span {
+        text-align: center;
+
+    }
+}
+
 .second {
     display: flex;
     justify-content: space-between;
@@ -72,7 +107,7 @@ body {
 .second span {
     font-size: 18px;
     font-weight: bold;
-text-align: center;
+    padding: 30px;
 }
 
 .third {
@@ -81,4 +116,12 @@ text-align: center;
     box-shadow: #10111f 0px 0px 10px;
     border-radius: 10px;
     background-color: white;
+}
+@media screen and (max-width: 600px) {
+    .third {
+        width: 80%;
+        align-items: center;
+        margin-left: auto;
+        margin-right: auto;
+     }
 }
