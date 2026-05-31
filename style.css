@@ -1,0 +1,84 @@
+body {
+    background-color: #ebe9e9;
+    font-family: Arial, sans-serif;
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+
+}
+
+.header {
+    background-color: #10111f;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+}
+
+.main {
+    margin-top: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.budget-expense {
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    align-items: start;
+    width: 300px;
+}
+
+.budget-expense h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.input {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    width: 90%;
+}
+
+.button {
+    background-color: #10111f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 40px;
+    cursor: pointer;
+}
+
+.second {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: rgb(37, 37, 58);
+    align-items: center;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    color: white;
+}
+
+
+.second span {
+    font-size: 18px;
+    font-weight: bold;
+text-align: center;
+}
+
+.third {
+    margin-top: 30px;
+    padding: 20px;
+    box-shadow: #10111f 0px 0px 10px;
+    border-radius: 10px;
+    background-color: white;
+}

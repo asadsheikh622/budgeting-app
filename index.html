@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <h1>BUDGET APP FOR FASHION OR HUM</h1>
+    </header>
+    <section>
+        <div class="main">
+            <div class="budget-expense">
+                <h2>Budget</h2>
+                <input class="input" type="number" id="budget-input" placeholder="Enter Total Amount">
+                <button onclick="output()" class="button" id="add-budget-btn">Set Budget</button>
+            </div>
+            <div class="budget-expense">
+                <h2>Expenses</h2>
+                <input class="input" type="text" id="expense-input1" placeholder="product type">
+                <input class="input" type="number" id="expense-input" placeholder="Enter expense">
+                <button class="button" id="add-expense-btn" onclick="secondoutput()">Check Budget</button>
+            </div>
+        </div>
+        <div class="second">
+            <div>
+                <h3>Total Budget</h3> 
+                <span  id="span1">0</span>
+            </div>
+            <div>
+                <h3>Expenses</h3>
+                <span  id="span2">0</span>
+            </div>
+            <div>
+                <h3>Balance</h3>
+                <span id="span3">0</span>
+            </div>
+        </div>
+
+
+        <div class="third">
+            <h2>Expence List</h2>
+            <div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
