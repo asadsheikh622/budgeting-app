@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <script defer src="app.js"></script>
 </head>
 
@@ -29,12 +32,12 @@
         </div>
         <div class="second">
             <div>
-                <h3>Total Budget</h3> 
-                <span  id="span1">0</span>
+                <h3>Total Budget</h3>
+                <span id="span1">0</span>
             </div>
             <div>
                 <h3>Expenses</h3>
-                <span  id="span2">0</span>
+                <span id="span2">0</span>
             </div>
             <div>
                 <h3>Balance</h3>
@@ -44,13 +47,16 @@
 
 
         <div class="third">
-            <h2>Expence List</h2>
-            <div>
-                <div></div>
-                <div></div>
-                <div></div>
+            <h2>Expense List</h2>
+            <div class="list" id="expense-list">
+                <div id="item1"></div>
+                <div id="item2"></div>
+                <div>
+                 <button onclick="upt()" class="button"> <i class="fa-solid fa-pen-to-square"></i></button>  
+                 <button onclick="dlt()"class="button">   <i class="fa-solid fa-trash"></i></button>
+                </div>
             </div>
-        </div>
+         </div>
     </section>
 </body>
 
